@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="light" style=""><head><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&amp;family=Noto+Serif+JP:wght@400;600&amp;display=swap" rel="stylesheet" data-editor-preserved="true"><link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400&amp;display=swap" rel="stylesheet" data-editor-preserved="true"><link href="https://fonts.googleapis.com/css2?family=Open%20Sans:wght@400&amp;display=swap" rel="stylesheet" data-editor-preserved="true"><link href="https://fonts.googleapis.com/css2?family=Google%20Sans:wght@400&amp;display=swap" rel="stylesheet" data-editor-preserved="true"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400&amp;display=swap" rel="stylesheet" data-editor-preserved="true"><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400&amp;display=swap" rel="stylesheet" data-editor-preserved="true">
+    
+    
+    <title>塩尻ワイナリーフェスタで評価が高く飲んでおくべきワイナリー／ワイン</title>
+    
+    
+    
+    <style>
+      :root {
+        --wine-red: #7b113a;
+        --gold: #b38d4b;
+        --forest-green: #2c5234;
+        --bg-color: #fdfdfb;
+        --card-bg: #ffffff;
+        --text-main: #333333;
+        --text-muted: #666666;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        font-family: 'Noto Sans JP', sans-serif;
+        background-color: var(--bg-color);
+        color: var(--text-main);
+        line-height: 1.8;
+        margin: 0;
+        padding: 0;
+      }
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6 {
+        font-family: 'Noto Serif JP', serif;
+        color: var(--wine-red);
+      }
+      .container {
+        max-width: 980px;
+        margin: 0 auto;
+        padding: 2rem 1.5rem;
+      }
+      .hero {
+        text-align: center;
+        margin-bottom: 3rem;
+      }
+      .hero img {
+        max-width: 100%;
+        height: auto;
+        border-radius: 8px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        margin-bottom: 1.5rem;
+      }
+      .hero h1 {
+        font-size: 2rem;
+        margin-bottom: 1rem;
+        line-height: 1.4;
+      }
+      .hero-meta {
+        font-size: 0.9rem;
+        color: var(--text-muted);
+        margin-bottom: 0.5rem;
+      }
+      .hero-lead {
+        max-width: 46rem;
+        margin: 0 auto 1rem;
+        font-size: 1rem;
+        color: var(--text-main);
+      }
+      .hero-note {
+        font-size: 0.85rem;
+        color: var(--wine-red);
+        background: #f9ecec;
+        display: inline-block;
+        padding: 0.5rem 1rem;
+        border-radius: 4px;
+      }
+      .nav-pills {
+        display: flex;
+        flex-wrap: nowrap;
+        gap: 0.8rem;
+        justify-content: flex-start;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: thin;
+        margin-bottom: 3rem;
+        padding: 1rem 0;
+        border-bottom: 1px solid #eaeaea;
+        border-top: 1px solid #eaeaea;
+        position: sticky;
+        top: 0;
+        background: rgba(253, 253, 251, 0.94);
+        backdrop-filter: blur(10px);
+        z-index: 10;
+      }
+      .nav-pills a {
+        text-decoration: none;
+        color: var(--wine-red);
+        background: #fff;
+        border: 1px solid var(--wine-red);
+        padding: 0.5rem 1.2rem;
+        border-radius: 999px;
+        font-size: 0.95rem;
+        font-weight: 500;
+        white-space: nowrap;
+        flex: 0 0 auto;
+        transition: all 0.2s ease;
+      }
+      .nav-pills a:hover {
+        background: var(--wine-red);
+        color: #fff;
+      }
+      @media (min-width: 900px) {
+        .nav-pills {
+          justify-content: center;
+        }
+      }
+      section {
+        margin-bottom: 4rem;
+      }
+      section h2 {
+        font-size: 1.7rem;
+        border-bottom: 2px solid var(--gold);
+        padding-bottom: 0.5rem;
+        margin-bottom: 1.5rem;
+      }
+      .conclusion {
+        background: #fff;
+        border-left: 4px solid var(--wine-red);
+        padding: 1.5rem;
+        border-radius: 0 8px 8px 0;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+        font-size: 1.05rem;
+      }
+      .grid-cards {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+      @media (min-width: 768px) {
+        .grid-cards {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+      .card {
+        background: var(--card-bg);
+        border-radius: 12px;
+        padding: 1.5rem;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        border: 1px solid #f0f0f0;
+        position: relative;
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+      }
+      .card:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
+      }
+      .card-badge {
+        display: inline-block;
+        background: var(--forest-green);
+        color: #fff;
+        font-size: 0.8rem;
+        font-weight: 700;
+        padding: 0.25rem 0.75rem;
+        border-radius: 4px;
+        margin-bottom: 1rem;
+      }
+      .card h3 {
+        font-size: 1.3rem;
+        margin: 0 0 1rem 0;
+        color: var(--wine-red);
+      }
+      .card-item {
+        margin-bottom: 0.8rem;
+        font-size: 0.95rem;
+      }
+      .card-item strong {
+        color: var(--gold);
+        display: block;
+        font-size: 0.85rem;
+        text-transform: uppercase;
+        margin-bottom: 0.2rem;
+      }
+      .card-reason {
+        background: #fcfaf5;
+        padding: 0.8rem;
+        border-radius: 6px;
+        font-size: 0.85rem;
+        color: var(--text-muted);
+        margin-top: 1rem;
+        border-left: 3px solid var(--gold);
+      }
+      ul.custom-list {
+        padding-left: 1.5rem;
+      }
+      ul.custom-list li {
+        margin-bottom: 0.5rem;
+      }
+      .list-group {
+        margin-bottom: 2rem;
+      }
+      .list-group h3 {
+        font-size: 1.2rem;
+        margin-bottom: 0.8rem;
+        color: var(--text-main);
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+      }
+      .list-group h3::before {
+        content: '';
+        display: inline-block;
+        width: 6px;
+        height: 18px;
+        background: var(--wine-red);
+        border-radius: 3px;
+      }
+      .source-list {
+        font-size: 0.85rem;
+        word-break: break-all;
+      }
+      .source-list a {
+        color: var(--forest-green);
+        text-decoration: underline;
+      }
+      .map-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 1rem;
+        margin-top: 1.5rem;
+      }
+      .map-card,
+      .route-card {
+        background: #fff;
+        border: 1px solid #eee7df;
+        border-radius: 12px;
+        padding: 1rem 1.1rem;
+        box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+      }
+      .map-card h3,
+      .route-card h3 {
+        margin: 0 0 0.5rem 0;
+        font-size: 1.05rem;
+      }
+      .map-card p,
+      .route-card p {
+        margin: 0.2rem 0 0;
+        font-size: 0.94rem;
+      }
+      .map-card a {
+        color: var(--forest-green);
+        font-weight: 700;
+        text-decoration: underline;
+      }
+      .route-flow {
+        display: grid;
+        gap: 1rem;
+        margin-top: 1.5rem;
+      }
+      .route-step {
+        display: grid;
+        grid-template-columns: 2.25rem 1fr;
+        gap: 0.9rem;
+        align-items: start;
+        background: #fff;
+        border: 1px solid #f0e8e0;
+        border-radius: 12px;
+        padding: 1rem;
+        box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+      }
+      .route-step-number {
+        width: 2.25rem;
+        height: 2.25rem;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 999px;
+        background: var(--wine-red);
+        color: #fff;
+        font-weight: 700;
+      }
+      .route-step h4 {
+        margin: 0 0 0.3rem 0;
+        font-size: 1rem;
+      }
+      .route-note {
+        background: #fcfaf5;
+        border-left: 4px solid var(--gold);
+        padding: 1rem 1rem 1rem 1.1rem;
+        border-radius: 0 10px 10px 0;
+        margin-top: 1.25rem;
+        font-size: 0.95rem;
+      }
+      @media (min-width: 768px) {
+        .map-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+      footer {
+        text-align: center;
+        padding: 2rem 0;
+        font-size: 0.8rem;
+        color: #999;
+        border-top: 1px solid #eaeaea;
+        margin-top: 4rem;
+      }
+      @media (max-width: 640px) {
+        .container {
+          padding: 1.2rem 1rem 2rem;
+        }
+        .hero h1 {
+          font-size: 1.65rem;
+        }
+        section h2 {
+          font-size: 1.4rem;
+        }
+        .card {
+          padding: 1.2rem;
+        }
+      }
+    </style>
+  </head>
+  <body style="font-size: 16px;">
+    <div class="container">
+      
+      <div class="hero"><ul><li><img src="https://www.shiojiri-winery-fes.jp/material/img/swf_banner_2026b_1200x1200.png" alt="塩尻ワイナリーフェスタ2026 バナー" data-height-listener-added="true">&nbsp;<br></li></ul>
+        <h1>塩尻ワイナリーフェスタで<br>評価が高く飲んでおくべき<br>ワイナリー／ワイン</h1>
+        <p class="hero-lead">
+          桔梗ヶ原メルローの王道から、柿沢シャルドネの実力派、新鋭ワイナリーの個性派まで。
+          初参加でも選びやすいように、評価・地域性・当日優先度の観点で飲んでおきたい銘柄候補を1ページに整理しました。
+        </p>
+        <div class="hero-meta">更新日：2026-05-20</div>
+        <div class="hero-note">※当日の提供銘柄は変更になる可能性があります。現地ブースでご確認ください。</div>
+      </div>
+
+      
+      <nav class="nav-pills">
+        <a href="#conclusion">1) 結論</a>
+        <a href="#must-drink">2) 最優先で飲みたいワイナリー</a>
+        <a href="#recommendations">3) 好み別おすすめ</a>
+        <a href="#map-route">4) 地図・回遊順</a>
+        <a href="#tips">5) 回り方のコツ</a>
+        <a href="#sources">6) 出典</a>
+      </nav>
+
+      
+      <section id="conclusion">
+        <h2>1) 結論：まずはここを押さえよう</h2>
+        <div class="conclusion">
+          <p>
+            塩尻ワインの象徴である<strong>「桔梗ヶ原メルロー」</strong>は絶対に外せない王道です。さらに近年は<strong>「柿沢シャルドネ」</strong>など高品質な白ワインも注目を集めています。
+          </p>
+          <p>
+            フェスタの醍醐味は、大手・老舗の安定感と、新鋭ワイナリーの個性を同時に楽しめること。まずは<strong>『王道1杯＋気になる個性派1杯』</strong>の組み合わせからスタートし、バランスよく巡ると満足度が格段に上がります。
+          </p>
+        </div>
+      </section>
+
+      
+      <section id="must-drink">
+        <h2>2) 最優先で飲みたいワイナリー 厳選8社</h2>
+        <p class="hero-lead" style="text-align:left; margin:0 0 1.5rem 0; max-width:none;">
+          受賞歴だけでなく、塩尻らしさ・現地での満足度・飲み比べのしやすさも踏まえて選びました。迷ったら、まずは<strong>王道の1杯</strong>と<strong>個性派の1杯</strong>を1つずつ選ぶのがおすすめです。
+        </p>
+        <div class="grid-cards">
+          
+          <div class="card">
+            <div class="card-badge">王道・最高峰</div>
+            <h3>シャトー・メルシャン桔梗ヶ原ワイナリー</h3>
+            <div class="card-item">
+              <strong>まず狙いたい1杯</strong>
+              桔梗ヶ原メルロー系（ヴィンテージ問わず）
+            </div>
+            <div class="card-item">
+              <strong>注目ポイント</strong>
+              塩尻の「格」を体現する至高の赤ワイン。国際舞台で日本ワインの地位を押し上げた伝説の銘柄です。
+            </div>
+            <div class="card-item">
+              <strong>こんな人におすすめ</strong>
+              塩尻の歴史と最高品質を体験したい方。
+            </div>
+            <div class="card-reason">
+              【評価の根拠】1985年ヴィンテージがリュブリアーナ国際ワインコンクールでグランド・ゴールドを受賞して以来、常に高評価を獲得。
+            </div>
+          </div>
+
+          
+          <div class="card">
+            <div class="card-badge">白の実力派</div>
+            <h3>サンサンワイナリー</h3>
+            <div class="card-item">
+              <strong>まず狙いたい1杯</strong>
+              柿沢シャルドネネイキッド 2023 / シャトーサンサンシラー 2023
+            </div>
+            <div class="card-item">
+              <strong>注目ポイント</strong>
+              標高840m超の柿沢地区で育つシャルドネの美しい酸味。シラーも見逃せない完成度です。
+            </div>
+            <div class="card-item">
+              <strong>こんな人におすすめ</strong>
+              美しい酸を持つ白ワインが好きな方、高品質なシラーを探している方。
+            </div>
+            <div class="card-reason">
+              【評価の根拠】日本ワインコンクール2025にて「柿沢シャルドネネイキッド」が金賞、「シャトーサンサンシラー」が銅賞を受賞。
+            </div>
+          </div>
+
+          
+          <div class="card">
+            <div class="card-badge">塩尻の伝統</div>
+            <h3>林農園（五一わいん）</h3>
+            <div class="card-item">
+              <strong>まず狙いたい1杯</strong>
+              エステートゴイチ メルロ 柿沢 2021 / 龍眼（白）
+            </div>
+            <div class="card-item">
+              <strong>注目ポイント</strong>
+              メルロの力強さと、塩尻伝統の品種「龍眼」の個性を両方味わえる懐の広さが魅力。
+            </div>
+            <div class="card-item">
+              <strong>こんな人におすすめ</strong>
+              確かな実力のメルローと、地元らしい土着品種を楽しみたい方。
+            </div>
+            <div class="card-reason">
+              【評価の根拠】フェスタ公式でも紹介される「エステートゴイチ メルロ 柿沢 2021」は日本ワインコンクール2024金賞。龍眼系も塩尻らしさを語るうえで外せません。
+            </div>
+          </div>
+
+          
+          <div class="card">
+            <div class="card-badge">注目の新鋭</div>
+            <h3>いにしぇの里葡萄酒</h3>
+            <div class="card-item">
+              <strong>まず狙いたい1杯</strong>
+              ピノ・ノワール「光」キュベ・ミツタカ 2023 / Muscat Bailey A「春」Fluffy 2023
+            </div>
+            <div class="card-item">
+              <strong>注目ポイント</strong>
+              標高850mの北小野地区から生み出されるエレガントな酸。通好みの繊細な造り。
+            </div>
+            <div class="card-item">
+              <strong>こんな人におすすめ</strong>
+              最新のテロワールや、軽やかで香りの良い赤ワインが好きな方。
+            </div>
+            <div class="card-reason">
+              【評価の根拠】「光 キュベ・ミツタカ 2023」がIWC 2025で銀賞、「Fluffy 2023」がジャパンワインコンペティション2024金賞と、近年の評価上昇が目立ちます。
+            </div>
+          </div>
+
+          
+          <div class="card">
+            <div class="card-badge">大手の安定感</div>
+            <h3>アルプス</h3>
+            <div class="card-item">
+              <strong>まず狙いたい1杯</strong>
+              ミュゼドゥヴァン ダイナスティ 塩尻メルロー 2023
+            </div>
+            <div class="card-item">
+              <strong>注目ポイント</strong>
+              徹底した品質管理から生まれる、ブレのない「塩尻メルロー」のひとつの完成形。
+            </div>
+            <div class="card-item">
+              <strong>こんな人におすすめ</strong>
+              安定してクオリティの高い、しっかりとした赤ワインを飲みたい方。
+            </div>
+            <div class="card-reason">
+              【評価の根拠】上記銘柄および「塩尻メルロー＆カベルネ・ソーヴィニヨン2023」が日本ワインコンクールで金賞を受賞。
+            </div>
+          </div>
+
+          
+          <div class="card">
+            <div class="card-badge">老舗のクラシック</div>
+            <h3>信濃ワイン</h3>
+            <div class="card-item">
+              <strong>まず狙いたい1杯</strong>
+              信濃桔梗ヶ原メルロ / 信濃 樽熟メルロ
+            </div>
+            <div class="card-item">
+              <strong>注目ポイント</strong>
+              桔梗ヶ原の風土を実直に表現した、クラシックで重厚感のある王道メルロー。
+            </div>
+            <div class="card-item">
+              <strong>こんな人におすすめ</strong>
+              流行に流されない、歴史ある重厚な樽熟成ワインをじっくり味わいたい方。
+            </div>
+            <div class="card-reason">
+              【評価の根拠】過去に国産ワインコンクールで「金賞最優秀カテゴリー賞」を獲得するなど、長年にわたり国内外で受賞を重ねる。
+            </div>
+          </div>
+
+          
+          <div class="card">
+            <div class="card-badge">多様な個性</div>
+            <h3>DOMAINE SOURIRE</h3>
+            <div class="card-item">
+              <strong>まず狙いたい1杯</strong>
+              メルロ120 CodeIV 2025 / ブラッククイーン甘口 2025
+            </div>
+            <div class="card-item">
+              <strong>注目ポイント</strong>
+              辛口の正統派メルロから、甘口のブラッククイーンまで、幅広い表現力が楽しいワイナリー。
+            </div>
+            <div class="card-item">
+              <strong>こんな人におすすめ</strong>
+              辛口だけでなく、上質な甘口赤ワインなど変化球も楽しみたい方。
+            </div>
+            <div class="card-reason">
+              【評価の根拠】上記2銘柄がいずれもフェミナリーズ世界ワインコンクールで金賞を受賞し、女性審査員からの評価が特に高い。
+            </div>
+          </div>
+
+          
+          <div class="card">
+            <div class="card-badge">メルロ特化</div>
+            <h3>Domaine KOSEI</h3>
+            <div class="card-item">
+              <strong>まず狙いたい1杯</strong>
+              片丘メルロ アメリカンオーク / プレミアム メルロ
+            </div>
+            <div class="card-item">
+              <strong>注目ポイント</strong>
+              片丘地区で「メルロ」に特化して栽培・醸造を行うこだわりの強さ。
+            </div>
+            <div class="card-item">
+              <strong>こんな人におすすめ</strong>
+              造り手の情熱を感じる、ストイックなボルドー品種好きの方。
+            </div>
+            <div class="card-reason">
+              【評価の根拠】収量制限を行った凝縮感のあるメルロを追求し、トップレストランやホテルでも採用が広がる実力派。
+            </div>
+          </div>
+        </div>
+      </section>
+
+      
+      <section id="recommendations">
+        <h2>3) 好み別おすすめラインナップ</h2>
+
+        <div class="list-group">
+          <h3>豊かな赤ワイン派</h3>
+          <ul class="custom-list">
+            <li><strong>シャトー・メルシャン：</strong> 桔梗ヶ原メルロー（圧倒的な品格）</li>
+            <li><strong>アルプス：</strong> ダイナスティ 塩尻メルロー（大手の技術が光る完成度）</li>
+            <li><strong>Domaine KOSEI：</strong> 片丘メルロ（メルロ特化の情熱）</li>
+          </ul>
+        </div>
+
+        <div class="list-group">
+          <h3>上質な白ワイン派</h3>
+          <ul class="custom-list">
+            <li><strong>サンサンワイナリー：</strong> 柿沢シャルドネネイキッド（美しい酸味）</li>
+            <li><strong>いにしぇの里葡萄酒：</strong> リースリング系（エレガントな香り）</li>
+          </ul>
+        </div>
+
+        <div class="list-group">
+          <h3>塩尻らしさ・品種重視</h3>
+          <ul class="custom-list">
+            <li><strong>五一わいん：</strong> 龍眼（古くから親しまれる土着品種）</li>
+            <li><strong>DOMAINE SOURIRE：</strong> ブラッククイーン（日本固有交配種ならではの濃い色調と酸）</li>
+          </ul>
+        </div>
+
+        <div class="list-group">
+          <h3>受賞ワイン優先で飲みたい人</h3>
+          <ul class="custom-list">
+            <li><strong>サンサンワイナリー：</strong> 柿沢シャルドネネイキッド 2023（金賞）</li>
+            <li><strong>五一わいん：</strong> エステートゴイチ メルロ 柿沢 2021（金賞）</li>
+            <li><strong>アルプス：</strong> ダイナスティ 塩尻メルロー 2023（金賞）</li>
+            <li><strong>いにしぇの里葡萄酒：</strong> 光 キュベ・ミツタカ 2023（IWC銀賞）</li>
+          </ul>
+        </div>
+
+        <div class="list-group">
+          <h3>新しい造り手を試したい人</h3>
+          <ul class="custom-list">
+            <li><strong>いにしぇの里葡萄酒：</strong> 北小野地区の新しいテロワール</li>
+            <li><strong>DOMAINE SOURIRE：</strong> 遊休農地を再生した若き情熱</li>
+            <li><strong>Domaine KOSEI：</strong> 片丘でメルロ一本に絞るストイックな造り</li>
+          </ul>
+        </div>
+      </section>
+
+      
+      <section id="map-route">
+        <h2>4) 地図・回遊順</h2>
+        <p class="hero-lead" style="text-align:left; margin:0 0 1rem 0; max-width:none;">
+          公式案内では、ワイナリーめぐりの主な動線は<strong>塩尻駅東口</strong>を起点に、<strong>サンサンワイナリー</strong>、<strong>井筒ワイン周辺エリア</strong>、そして駅側の<strong>サントリー塩尻ワイナリー</strong>を組み合わせる形です。まずは離れた1軒を先に、その後まとまって回れるエリアを続けると動きやすくなります。
+        </p>
+
+        <div class="map-grid">
+          <div class="map-card">
+            <h3>受付・起点</h3>
+            <p><strong>JR塩尻駅東口</strong></p>
+            <p>当日の受付拠点。まずここからスタート。</p>
+            <p><a href="https://www.google.com/maps/search/?api=1&amp;query=JR塩尻駅東口" target="_blank" rel="noopener">Googleマップで見る</a></p>
+          </div>
+          <div class="map-card">
+            <h3>単独で先に回りたい</h3>
+            <p><strong>サンサンワイナリー</strong></p>
+            <p>柿沢シャルドネを狙うなら早めが安心です。</p>
+            <p><a href="https://www.google.com/maps/search/?api=1&amp;query=サンサンワイナリー+塩尻" target="_blank" rel="noopener">Googleマップで見る</a></p>
+          </div>
+          <div class="map-card">
+            <h3>まとまって比較しやすい</h3>
+            <p><strong>井筒ワイン周辺エリア</strong></p>
+            <p>井筒ワイン・五一わいん・シャトー・メルシャンを比較しやすいエリア。</p>
+            <p><a href="https://www.google.com/maps/search/?api=1&amp;query=井筒ワイン+塩尻" target="_blank" rel="noopener">井筒ワインを地図で見る</a></p>
+          </div>
+          <div class="map-card">
+            <h3>駅側で締めやすい</h3>
+            <p><strong>サントリー塩尻ワイナリー</strong></p>
+            <p>駅方面の動線と相性がよく、終盤の調整に向きます。</p>
+            <p><a href="https://www.google.com/maps/search/?api=1&amp;query=サントリー塩尻ワイナリー" target="_blank" rel="noopener">Googleマップで見る</a></p>
+          </div>
+          <div class="map-card">
+            <h3>最後に立ち寄る候補</h3>
+            <p><strong>平出遺跡公園</strong></p>
+            <p>ワインピクニック会場。食事や休憩を挟みながら締めやすいスポットです。</p>
+            <p><a href="https://www.google.com/maps/search/?api=1&amp;query=平出遺跡公園+塩尻" target="_blank" rel="noopener">Googleマップで見る</a></p>
+          </div>
+        </div>
+
+        <div class="route-flow">
+          <div class="route-step">
+            <div class="route-step-number">1</div>
+            <div>
+              <h4>塩尻駅東口で受付</h4>
+              <p>朝の早い時間に受付を済ませ、人気銘柄の売り切れ前に動き始めます。</p>
+            </div>
+          </div>
+          <div class="route-step">
+            <div class="route-step-number">2</div>
+            <div>
+              <h4>サンサンワイナリーへ先行</h4>
+              <p>単独で離れているため、後回しにするより先に回るほうが時間調整しやすくなります。</p>
+            </div>
+          </div>
+          <div class="route-step">
+            <div class="route-step-number">3</div>
+            <div>
+              <h4>井筒ワイン周辺の3軒を比較</h4>
+              <p>井筒ワイン → 林農園（五一わいん） → シャトー・メルシャンの順で、桔梗ヶ原メルローや龍眼の違いを見比べるのがおすすめです。</p>
+            </div>
+          </div>
+          <div class="route-step">
+            <div class="route-step-number">4</div>
+            <div>
+              <h4>駅方面に戻ってサントリー</h4>
+              <p>終盤は駅側のワイナリーで締めると、時間切れのリスクを抑えやすくなります。</p>
+            </div>
+          </div>
+          <div class="route-step">
+            <div class="route-step-number">5</div>
+            <div>
+              <h4>余力があれば平出遺跡公園へ</h4>
+              <p>最後はピクニック会場で軽食と一緒に余韻を楽しむ流れがきれいです。</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="route-note">
+          <strong>迷ったらこの順番：</strong>
+          塩尻駅東口 → サンサンワイナリー → 井筒ワイン周辺3軒 → サントリー塩尻ワイナリー → 平出遺跡公園。
+          「離れた1軒を先、まとまったエリアを後」にすると、移動ロスを減らしやすくなります。
+        </div>
+      </section>
+
+      
+      <section id="tips">
+        <h2>5) 回り方のコツ</h2>
+        <ul class="custom-list">
+          <li>
+            <strong>人気銘柄は先に：</strong>
+            金賞受賞ワインや限定品（シャトー・メルシャンなど）は早めに品切れになることがあります。見かけたら優先的に試しましょう。
+          </li>
+          <li>
+            <strong>比較試飲の視点を持つ：</strong>
+            同じ「塩尻メルロー」でも、桔梗ヶ原（平坦地）と柿沢・片丘（傾斜地）で味わいが異なります。産地ごとの違いを意識するとより楽しめます。
+          </li>
+          <li>
+            <strong>赤白を交互に挟む：</strong>
+            重厚なメルローが続く場合は、サンサンワイナリーのシャルドネや五一わいんの龍眼など、スッキリした白を挟むと舌がリセットされます。
+          </li>
+          <li>
+            <strong>水分・食事も忘れずに：</strong>
+            ワインと同量のお水を飲むことを推奨します。会場のキッチンカー等で塩尻グルメとのペアリングも楽しみましょう。
+          </li>
+          <li>
+            <strong>提供銘柄は当日確認：</strong>
+            コンクール受賞ワインは希少なため、フェスタ当日に必ず提供されるとは限りません。ブースのメニュー表をチェックしましょう。
+          </li>
+        </ul>
+      </section>
+
+      
+      <section id="sources">
+        <h2>6) 出典・参考リンク</h2>
+        <ul class="custom-list source-list">
+          <li>
+            塩尻ワイナリーフェスタ公式：<br><a href="https://www.shiojiri-winery-fes.jp/" target="_blank" rel="noopener">https://www.shiojiri-winery-fes.jp/</a>
+          </li>
+          <li>
+            フェスタ参加ワイナリー紹介：<br><a href="https://www.shiojiri-winery-fes.jp/winery.php" target="_blank" rel="noopener">https://www.shiojiri-winery-fes.jp/winery.php</a>
+          </li>
+          <li>
+            林農園（五一わいん）：<br><a href="https://www.goichiwine.co.jp/" target="_blank" rel="noopener">https://www.goichiwine.co.jp/</a>
+          </li>
+          <li>
+            信濃ワイン：<br><a href="https://sinanowine.co.jp/" target="_blank" rel="noopener">https://sinanowine.co.jp/</a>
+          </li>
+          <li>
+            信濃ワイン 受賞歴：<br><a href="https://sinanowine.co.jp/about/award/" target="_blank" rel="noopener">https://sinanowine.co.jp/about/award/</a>
+          </li>
+          <li>
+            井筒ワイン：<br><a href="http://www.izutsuwine.co.jp/" target="_blank" rel="noopener">http://www.izutsuwine.co.jp/</a>
+          </li>
+          <li>
+            シャトー・メルシャン桔梗ヶ原ワイナリー：<br><a href="https://www.chateaumercian.com/winery/kikyogahara/" target="_blank" rel="noopener">https://www.chateaumercian.com/winery/kikyogahara/</a>
+          </li>
+          <li>
+            シャトー・メルシャン 受賞歴：<br><a href="https://www.chateaumercian.com/aboutus/award/" target="_blank" rel="noopener">https://www.chateaumercian.com/aboutus/award/</a>
+          </li>
+          <li>
+            サンサンワイナリー：<br><a href="https://sun-vision.or.jp/sunsunwinery/" target="_blank" rel="noopener">https://sun-vision.or.jp/sunsunwinery/</a>
+          </li>
+          <li>
+            サンサンワイナリー 受賞報告：<br><a href="https://sun-vision.or.jp/recruit/sunsunstyleblog/2025/07/26/35829/" target="_blank" rel="noopener">https://sun-vision.or.jp/recruit/sunsunstyleblog/2025/07/26/35829/</a>
+          </li>
+          <li>
+            いにしぇの里葡萄酒：<br><a href="https://inishe-no-sato.com/" target="_blank" rel="noopener">https://inishe-no-sato.com/</a>
+          </li>
+          <li>
+            いにしぇの里葡萄酒 ワインリスト：<br><a href="https://inishe-no-sato.com/winelist/" target="_blank" rel="noopener">https://inishe-no-sato.com/winelist/</a>
+          </li>
+          <li>
+            アルプス：<br><a href="https://www.alpswine.com/" target="_blank" rel="noopener">https://www.alpswine.com/</a>
+          </li>
+          <li>
+            DOMAINE SOURIRE（ドメーヌ・スリエ）：<br><a href="https://www.domaine-sourire.jp/" target="_blank" rel="noopener">https://www.domaine-sourire.jp/</a>
+          </li>
+          <li>
+            Domaine KOSEI（ドメーヌ・コーセイ）：<br><a href="https://domaine-kosei.com/" target="_blank" rel="noopener">https://domaine-kosei.com/</a>
+          </li>
+        </ul>
+      </section>
+    </div>
+
+    <footer>
+      <p>
+        ※本ページはイベント参加者向けの公開用まとめページ（非公式資料）です。最新情報は各公式サイトをご確認ください。
+      </p>
+    </footer>
+  
+
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v833ccba57c9e4d2798f2e76cebdd09a11778172276447" integrity="sha512-57MDmcccJXYtNnH+ZiBwzC4jb2rvgVCEokYN+L/nLlmO8rfYT/gIpW2A569iJ/3b+0UEasghjuZH/ma3wIs/EQ==" data-cf-beacon='{"version":"2024.11.0","token":"4edd5f8ec12a48cfa682ab8261b80a79","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body></html>
